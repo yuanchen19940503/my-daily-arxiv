@@ -1,0 +1,562 @@
+[
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.19004",
+    "title": "Support for structure near $20\\,M_\\odot$ and $60\\,M_\\odot$ in the GWTC-5.0 binary black hole primary-mass distribution with two independent flexible analyses",
+    "authors": [
+      "Sofia Alvarez-Lopez",
+      "Ivan Juarez Reyes",
+      "Salvatore Vitale",
+      "Ben Farr",
+      "Amanda M. Farah"
+    ],
+    "link": "https://arxiv.org/abs/2612.19004",
+    "score": 0.5740185976028442
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.18703",
+    "title": "Primordial Black Holes in Dark Dimensions: From Quantum Evaporation to Gravitational-Wave Signatures",
+    "authors": [
+      "Waqas Ahmed",
+      "George K. Leontaris"
+    ],
+    "link": "https://arxiv.org/abs/2612.18703",
+    "score": 0.5541754961013794
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.18010",
+    "title": "Put priors on what you want to measure: strongly- versus weakly-parametrized models in gravitational-wave population analyses",
+    "authors": [
+      "Simona J. Miller",
+      "Jack Heinzel",
+      "Amanda M. Farah",
+      "Sofía Álvarez-López"
+    ],
+    "link": "https://arxiv.org/abs/2612.18010",
+    "score": 0.5523143410682678
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.17695",
+    "title": "Analysis of harmonic mode content in eccentric extreme-mass-ratio-inspiral waveform models",
+    "authors": [
+      "Brian Sheridan",
+      "Zachary Nasipak"
+    ],
+    "link": "https://arxiv.org/abs/2612.17695",
+    "score": 0.5297067761421204
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.18144",
+    "title": "Equal- and unequal-mass subpopulations of binary black holes with distinct spins",
+    "authors": [
+      "Jack Heinzel",
+      "Matthew Mould"
+    ],
+    "link": "https://arxiv.org/abs/2612.18144",
+    "score": 0.5072634220123291
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.18791",
+    "title": "Probing dissipative effects in cosmological phase transitions with space-based gravitational-wave detectors",
+    "authors": [
+      "Hansong Zhang",
+      "Qingyuan Liang",
+      "Sihao Xiao",
+      "Yang Xiao",
+      "Huai-Ke Guo"
+    ],
+    "link": "https://arxiv.org/abs/2612.18791",
+    "score": 0.49182024598121643
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.17835",
+    "title": "Two distinct mechanisms for radio pulsar emission: observational evidence from Murriyang and MeerKAT",
+    "authors": [
+      "Małgorzata Curyło",
+      "Simon Johnston",
+      "Ashley Bransgrove",
+      "Eric Thrane",
+      "Paul Lasky",
+      "Yuri Levin",
+      "Michael Kramer",
+      "Andrew Zic",
+      "N. D. Ramesh Bhat",
+      "Jacob Cardinal Tremblay",
+      "Valentina Di Marco",
+      "Huanchen Hu",
+      "Agastya Kapur",
+      "Wenhua Ling",
+      "Rami F. Mandow",
+      "Saurav Mishra",
+      "Daniel J. Reardon",
+      "Sparrow Roch",
+      "Karolina Rożko",
+      "Christopher J. Russel",
+      "Ryan M. Shannon",
+      "Lei Zhang"
+    ],
+    "link": "https://arxiv.org/abs/2612.17835",
+    "score": 0.4830663502216339
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.18088",
+    "title": "Numerical relativity surrogate for gravitational waveforms from eccentric nonspinning black hole binaries",
+    "authors": [
+      "Adhrit Ravichandran",
+      "Peter James Nee",
+      "Tousif Islam",
+      "Keefe Mitman",
+      "Scott E. Field",
+      "Vijay Varma",
+      "Michael Boyle",
+      "Andrea Ceja",
+      "Lawrence E. Kidder",
+      "Prayush Kumar",
+      "Marlo Morales",
+      "Harald P. Pfeiffer",
+      "Antoni Ramos-Buades",
+      "Katie Rink",
+      "Hannes R Rütter",
+      "Mark A. Scheel",
+      "Md Arif Shaikh",
+      "Daniel Tellez"
+    ],
+    "link": "https://arxiv.org/abs/2612.18088",
+    "score": 0.47516241669654846
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.18570",
+    "title": "Constraining the Inner Galactic Dark Matter Density Profile with the Cherenkov Telescope Array Observatory",
+    "authors": [
+      "Jaume Zuriaga-Puig",
+      "Viviana Gammaldi",
+      "Judit Pérez-Romero",
+      "Christopher Eckner",
+      "Gabrijela Zaharijaš"
+    ],
+    "link": "https://arxiv.org/abs/2612.18570",
+    "score": 0.4702150225639343
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.18858",
+    "title": "Global Structure of the Compact Binary Population: The Twin and Mixed Sequences",
+    "authors": [
+      "T. A. Callister",
+      "C. C. A. Mayer",
+      "E. Flanagan",
+      "F. Antonini"
+    ],
+    "link": "https://arxiv.org/abs/2612.18858",
+    "score": 0.46639060974121094
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.17935",
+    "title": "Relativistic radiative imaging of Kerr black holes: Subring asymptotics, singular interfaces, and interferometry",
+    "authors": [
+      "Tongfei Chu",
+      "Guohao Zhang"
+    ],
+    "link": "https://arxiv.org/abs/2612.17935",
+    "score": 0.46459969878196716
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.17539",
+    "title": "Completing the radiation reaction dynamics of eccentric precessing compact binaries at the second post-Newtonian order",
+    "authors": [
+      "Gonzalo Morras"
+    ],
+    "link": "https://arxiv.org/abs/2612.17539",
+    "score": 0.4636031687259674
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.17622",
+    "title": "Bayesian evidence and constraints on fermionic dark matter in ultramassive faint blue white dwarfs",
+    "authors": [
+      "E. H. Rodrigues",
+      "I. A. Lacerda",
+      "Geanderson A. Carvalho",
+      "Edson Otoniel",
+      "Jaziel G. Coelho"
+    ],
+    "link": "https://arxiv.org/abs/2612.17622",
+    "score": 0.4577983617782593
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.17577",
+    "title": "The shape of broad Balmer lines in quasars: accretion, inclination, and everything in between",
+    "authors": [
+      "Bartolomeo Trefoloni",
+      "Stefano Carniani",
+      "Roberto Maiolino",
+      "Francesco D'Eugenio",
+      "Xihan Ji",
+      "Alessandro Marconi",
+      "Cosimo Marconcini",
+      "Giovanni Mazzolari",
+      "Eleonora Parlanti",
+      "Guido Risaliti",
+      "Andrea Sacchi",
+      "Jan Scholtz",
+      "Matilde Signorini",
+      "Sandra Zamora"
+    ],
+    "link": "https://arxiv.org/abs/2612.17577",
+    "score": 0.4567747116088867
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.17517",
+    "title": "Learning Instrumental Noise Profiles in Signal-confusion Scenarios for Space-based Gravitational-wave Detectors",
+    "authors": [
+      "Dingkai Zhang",
+      "He Wang"
+    ],
+    "link": "https://arxiv.org/abs/2612.17517",
+    "score": 0.4564391076564789
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.17544",
+    "title": "Dark Matter Production during Pauli-Blocked Seesaw Cosmology",
+    "authors": [
+      "Catarina Cosme"
+    ],
+    "link": "https://arxiv.org/abs/2612.17544",
+    "score": 0.4555225670337677
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.18596",
+    "title": "Black-Hole Memory Relaxation as a Common Origin of Evaporation and Dynamical Dark Energy",
+    "authors": [
+      "G.M. Rhythm"
+    ],
+    "link": "https://arxiv.org/abs/2612.18596",
+    "score": 0.4535055160522461
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.17824",
+    "title": "Accretion-column structure and surface thermal emission in 1A 0535+262 near the critical luminosity: A Bayesian NuSTAR analysis with the Becker-Wolff model",
+    "authors": [
+      "Rodrigo R. da Silva",
+      "Rafael C. R. de Lima",
+      "Jaziel G. Coelho",
+      "José C. N. de Araújo"
+    ],
+    "link": "https://arxiv.org/abs/2612.17824",
+    "score": 0.44732120633125305
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.18097",
+    "title": "The non-thermal pressure profile of the Perseus cluster",
+    "authors": [
+      "Andrew Sullivan",
+      "Ross J. Turner",
+      "Martin A. Bourne",
+      "Stanislav S. Shabala",
+      "Chris Power"
+    ],
+    "link": "https://arxiv.org/abs/2612.18097",
+    "score": 0.4447336196899414
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.18028",
+    "title": "Sign-switching Dark Energy via Matter-Gravity Coupling",
+    "authors": [
+      "Hrishikesh Chakrabarty",
+      "Yen Chin Ong"
+    ],
+    "link": "https://arxiv.org/abs/2612.18028",
+    "score": 0.44438350200653076
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.17552",
+    "title": "MIDIS: Probing Little Red Dots at the Highest Redshifts",
+    "authors": [
+      "Gaurav Senthil Kumar",
+      "Jens Melinder",
+      "Soumil Maulick",
+      "Göran Östlin",
+      "Monish A. Poojar",
+      "Pierluigi Rinaldi",
+      "Pablo G. Pérez-González",
+      "Victoria Bollo",
+      "Mahmoud Hamed",
+      "Kaj Grimstrup",
+      "Laura Belling Fuglsang",
+      "Luis Colina",
+      "Almudena Alonso-Herrero",
+      "Santosh Harish",
+      "J. Álvarez-Márquez",
+      "Aayush Arya",
+      "Arjan Bik",
+      "Karina I. Caputi",
+      "Alejandro Crespo Gómez",
+      "Anjasha Gangopadhyay",
+      "Avinash Singh",
+      "Paul P. van der Werf",
+      "Fabian Walter"
+    ],
+    "link": "https://arxiv.org/abs/2612.17552",
+    "score": 0.4440067410469055
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.18230",
+    "title": "Resolving the fold pair: matched filtering of gravitational waves lensed near caustics",
+    "authors": [
+      "Anna Moreso Serra",
+      "Oleg Bulashenko"
+    ],
+    "link": "https://arxiv.org/abs/2612.18230",
+    "score": 0.4425436854362488
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.17991",
+    "title": "MeV Spectral Features from Electron Landau Transitions in Magnetar Environments",
+    "authors": [
+      "Nissim Fraija",
+      "Peter Veres"
+    ],
+    "link": "https://arxiv.org/abs/2612.17991",
+    "score": 0.4412042796611786
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.19014",
+    "title": "Dark Radiation from a Dynamical Radial Mode",
+    "authors": [
+      "Miriam Bulliri",
+      "Luca Visinelli"
+    ],
+    "link": "https://arxiv.org/abs/2612.19014",
+    "score": 0.44075095653533936
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.17819",
+    "title": "Dark Matter Polytonality: Signatures of Fractional Self-Interacting Dark Matter on Halo Structure",
+    "authors": [
+      "Shahed Shayan Arani",
+      "Sandip Roy",
+      "Ethan O. Nadler"
+    ],
+    "link": "https://arxiv.org/abs/2612.17819",
+    "score": 0.43858474493026733
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.18865",
+    "title": "Milli-lensing and Cold Dark Matter (TNG) Subhaloes. II. Application to the \"Dragon Arc\" transient images",
+    "authors": [
+      "Evencio Mediavilla",
+      "Felix M. Heinze",
+      "Giulia Despali",
+      "Luca Teodori",
+      "Jorge Martín Camalich"
+    ],
+    "link": "https://arxiv.org/abs/2612.18865",
+    "score": 0.4373339116573334
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.17525",
+    "title": "Scalar-Induced Gravitational Waves Across a Kination-Radiation Transition",
+    "authors": [
+      "Subham Chakraborty",
+      "Soubhik Kumar",
+      "Hanwen Tai",
+      "Lian-Tao Wang"
+    ],
+    "link": "https://arxiv.org/abs/2612.17525",
+    "score": 0.435167133808136
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.18947",
+    "title": "Evidence for the First GeV Gamma-ray Signal from a Thermonuclear Supernova",
+    "authors": [
+      "Milena Crnogorčević",
+      "Ariel Goobar",
+      "Tim Linden"
+    ],
+    "link": "https://arxiv.org/abs/2612.18947",
+    "score": 0.43482083082199097
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.18854",
+    "title": "Beyond gravitational memory: observable impact of oscillatory null radiation",
+    "authors": [
+      "Jann Zosso",
+      "David Maibach"
+    ],
+    "link": "https://arxiv.org/abs/2612.18854",
+    "score": 0.43472254276275635
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.17784",
+    "title": "Improved Constraints on the Central Intermediate-Mass Black Hole in Omega Centauri via an Expanded High-Velocity Stellar Sample",
+    "authors": [
+      "Kameron Goold",
+      "Anil Seth",
+      "Nadine Neumayer",
+      "Maximilian Häberle",
+      "Sebastian Kamann",
+      "Mayte Alfaro",
+      "Andrea Bellini",
+      "Holger Baumgardt",
+      "Isabella Carlton",
+      "C. Clontz",
+      "Anja Feldmeier-Krause",
+      "David Law",
+      "Mattia Libralato",
+      "Peter J. Smith",
+      "Glenn van de Ven",
+      "Zixian Wang",
+      "Matthew Whitaker"
+    ],
+    "link": "https://arxiv.org/abs/2612.17784",
+    "score": 0.4330176115036011
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.18671",
+    "title": "Are Gaia Dormant Black Holes Really Dormant?",
+    "authors": [
+      "Tatsuya Matsumoto",
+      "Ataru Tanikawa"
+    ],
+    "link": "https://arxiv.org/abs/2612.18671",
+    "score": 0.432728111743927
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.17535",
+    "title": "Edelweiss: reversible-jump sampling of LISA Galactic binaries with learned residual-conditioned proposals",
+    "authors": [
+      "Michele Vallisneri"
+    ],
+    "link": "https://arxiv.org/abs/2612.17535",
+    "score": 0.43013396859169006
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.18223",
+    "title": "Systematic Analysis of Universal Relations among Spin-Induced Multipole Moments and Tidal Deformabilities in Neutron Stars and Quark Stars",
+    "authors": [
+      "Hayato Miyazono",
+      "Koutarou Kyutoku",
+      "Kent Yagi"
+    ],
+    "link": "https://arxiv.org/abs/2612.18223",
+    "score": 0.430000901222229
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.17657",
+    "title": "Cosmological gravitational particle production in supergravity",
+    "authors": [
+      "Edward W. Kolb",
+      "Andrew J. Long",
+      "Evan McDonough",
+      "Sarunas Verner",
+      "Jingyuan Wang"
+    ],
+    "link": "https://arxiv.org/abs/2612.17657",
+    "score": 0.42993661761283875
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.15602",
+    "title": "Galactic rotation curves from non-Dirichlet General Relativity without dark matter",
+    "authors": [
+      "K. Sravan Kumar",
+      "Wolfgang J. R. Enzi",
+      "David Bacon"
+    ],
+    "link": "https://arxiv.org/abs/2612.15602",
+    "score": 0.4282000660896301
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.18886",
+    "title": "Scattering gravitational waveform at $G^4$ order in the small-velocity expansion",
+    "authors": [
+      "Giacomo Brunello",
+      "Stefano De Angelis",
+      "David A. Kosower",
+      "Radu Roiban",
+      "Fei Teng"
+    ],
+    "link": "https://arxiv.org/abs/2612.18886",
+    "score": 0.4276931881904602
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.18978",
+    "title": "A posterior-predictive perspective on CMB and DESI consistency",
+    "authors": [
+      "Marco Bonici",
+      "Will J. Percival",
+      "Nadir El Ariny",
+      "Ethan Smith"
+    ],
+    "link": "https://arxiv.org/abs/2612.18978",
+    "score": 0.4271896481513977
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.18096",
+    "title": "Dissipation and Optimal Control of Black Hole Phase Transitions",
+    "authors": [
+      "Chao Wang",
+      "Zhi Yuan Li",
+      "Xuan Rui Chen",
+      "Bin Wu"
+    ],
+    "link": "https://arxiv.org/abs/2612.18096",
+    "score": 0.4255860447883606
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.17978",
+    "title": "On Gravitational Baryogenesis in regularized 4D Einstein-Gauss-Bonnet Gravity",
+    "authors": [
+      "R. Darabi",
+      "H. Mohseni Sadjadi",
+      "P. Goodarzi"
+    ],
+    "link": "https://arxiv.org/abs/2612.17978",
+    "score": 0.4252045452594757
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.17621",
+    "title": "On the Riegert-Mottola-Mazur-Vaulin anomaly-induced effective action in compact-star spacetimes with stellar boundary",
+    "authors": [
+      "Joachim Pomper"
+    ],
+    "link": "https://arxiv.org/abs/2612.17621",
+    "score": 0.4241781532764435
+  }
+]
