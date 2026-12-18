@@ -1,0 +1,789 @@
+[
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27354",
+    "title": "Constraints on dark photons from continuous wave superradiance searches",
+    "authors": [
+      "Masha Baryakhtar",
+      "Ella Henry",
+      "Cristina Mondino"
+    ],
+    "link": "https://arxiv.org/abs/2612.27354",
+    "score": 0.5338307023048401
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.29024",
+    "title": "Spectral line illumination of Black Holes: new probes of spacetime",
+    "authors": [
+      "Padelis P. Papadopoulos",
+      "Konstantinos Kostaros",
+      "George Pappas",
+      "Wing-Fai Thi"
+    ],
+    "link": "https://arxiv.org/abs/2612.29024",
+    "score": 0.5267826318740845
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.28502",
+    "title": "Constraining Potential Third Bodies around Double White Dwarfs with Electromagnetic and Future Gravitational-Wave Observations",
+    "authors": [
+      "Jie Wu",
+      "Yao Xiao",
+      "Mengfei Sun",
+      "Jin Li"
+    ],
+    "link": "https://arxiv.org/abs/2612.28502",
+    "score": 0.5230536460876465
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27770",
+    "title": "Eccentric Extreme-Mass-Ratio Inspirals around Kazakov--Solodukhin Black Holes: Waveform Dephasing and Parameter Degeneracies",
+    "authors": [
+      "Shuai Qi",
+      "Chang Liu",
+      "Guoyang Fu",
+      "Yu-Mei Wu"
+    ],
+    "link": "https://arxiv.org/abs/2612.27770",
+    "score": 0.49817967414855957
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.29074",
+    "title": "GWTC-6.0: Methods for Identifying and Characterizing Gravitational-wave Transients",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration",
+      "A. G. Abac",
+      "A. Abe",
+      "I. Abouelfettouh",
+      "F. Acernese",
+      "K. Ackley",
+      "A. Adam",
+      "S. Adhicary",
+      "D. Adhikari",
+      "R. X. Adhikari",
+      "V. K. Adkins",
+      "S. Afroz",
+      "A. Agapito",
+      "D. Agarwal",
+      "M. Agathos",
+      "N. Aggarwal",
+      "S. Aggarwal",
+      "O. D. Aguiar",
+      "I.-L. Ahrend",
+      "L. Aiello",
+      "A. Ain",
+      "P. Ajith",
+      "T. Akutsu",
+      "L. Albers",
+      "W. Ali",
+      "S. Al-Kershi",
+      "C. Allene",
+      "A. Allocca",
+      "H. Almeida Silva Mascalhusk Bernardo Leite",
+      "S. Al-Shammari",
+      "J. A. Alvarez",
+      "S. Alvarez-Lopez",
+      "W. Amar",
+      "A. Amato",
+      "F. Amicucci",
+      "C. Amra",
+      "S. An",
+      "A. B. Anand",
+      "A. Ananyeva",
+      "S. B. Anderson",
+      "W. G. Anderson",
+      "M. Andia",
+      "M. Ando",
+      "F. Andrade-Oliveira",
+      "M. Andrés-Carcasona",
+      "J. L. Andrey",
+      "T. Andrić",
+      "J. Anglin",
+      "M. Ansari",
+      "J. M. Antelis",
+      "S. Antier",
+      "T. Aoki",
+      "M. Aoumi",
+      "E. Z. Appavuravther",
+      "E. A. Appelt",
+      "S. Appert",
+      "S. K. Apple",
+      "K. Arai",
+      "A. Araya",
+      "M. C. Araya",
+      "M. Arca Sedda",
+      "F. Arciprete",
+      "J. S. Areeda",
+      "N. Aritomi",
+      "F. Armato",
+      "S. Armstrong",
+      "N. Arnaud",
+      "M. Arogeti",
+      "R. R. Ashraf",
+      "G. Ashton",
+      "Y. Aso",
+      "L. Asprea",
+      "M. Assiduo",
+      "S. Assis de Souza Melo",
+      "S. M. Aston",
+      "P. Astone",
+      "P. S. Aswathi",
+      "F. Attadio",
+      "F. Aubin",
+      "K. AultONeal",
+      "G. Avallone",
+      "N. Avdeev",
+      "M. S. Averill",
+      "E. A. Avila",
+      "S. Babak",
+      "S. Bae",
+      "S. Bagnasco",
+      "S. Baimukhametova",
+      "L. Baiotti",
+      "T. Baka",
+      "K. A. Baker",
+      "T. Baker",
+      "G. Balbi",
+      "G. Baldi",
+      "N. Baldicchi",
+      "M. Ball",
+      "G. Ballardin",
+      "M. Ballelli"
+    ],
+    "link": "https://arxiv.org/abs/2612.29074",
+    "score": 0.49639981985092163
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.29073",
+    "title": "GWTC-6.0: An Introduction to Version 6.0 of the Gravitational-Wave Transient Catalog",
+    "authors": [
+      "LIGO Scientific Collaboration",
+      "Virgo Collaboration",
+      "KAGRA Collaboration",
+      "A. G. Abac",
+      "A. Abe",
+      "I. Abouelfettouh",
+      "F. Acernese",
+      "K. Ackley",
+      "A. Adam",
+      "S. Adhicary",
+      "D. Adhikari",
+      "R. X. Adhikari",
+      "V. K. Adkins",
+      "S. Afroz",
+      "A. Agapito",
+      "D. Agarwal",
+      "M. Agathos",
+      "N. Aggarwal",
+      "S. Aggarwal",
+      "O. D. Aguiar",
+      "I.-L. Ahrend",
+      "L. Aiello",
+      "A. Ain",
+      "P. Ajith",
+      "T. Akutsu",
+      "L. Albers",
+      "W. Ali",
+      "S. Al-Kershi",
+      "C. Allene",
+      "A. Allocca",
+      "H. Almeida Silva Mascalhusk Bernardo Leite",
+      "S. Al-Shammari",
+      "J. A. Alvarez",
+      "S. Alvarez-Lopez",
+      "W. Amar",
+      "A. Amato",
+      "F. Amicucci",
+      "C. Amra",
+      "S. An",
+      "A. B. Anand",
+      "A. Ananyeva",
+      "S. B. Anderson",
+      "W. G. Anderson",
+      "M. Andia",
+      "M. Ando",
+      "F. Andrade-Oliveira",
+      "M. Andrés-Carcasona",
+      "J. L. Andrey",
+      "T. Andrić",
+      "J. Anglin",
+      "M. Ansari",
+      "J. M. Antelis",
+      "S. Antier",
+      "T. Aoki",
+      "M. Aoumi",
+      "E. Z. Appavuravther",
+      "E. A. Appelt",
+      "S. Appert",
+      "S. K. Apple",
+      "K. Arai",
+      "A. Araya",
+      "M. C. Araya",
+      "M. Arca Sedda",
+      "F. Arciprete",
+      "J. S. Areeda",
+      "N. Aritomi",
+      "F. Armato",
+      "S. Armstrong",
+      "N. Arnaud",
+      "M. Arogeti",
+      "R. R. Ashraf",
+      "G. Ashton",
+      "Y. Aso",
+      "L. Asprea",
+      "M. Assiduo",
+      "S. Assis de Souza Melo",
+      "S. M. Aston",
+      "P. Astone",
+      "P. S. Aswathi",
+      "F. Attadio",
+      "F. Aubin",
+      "K. AultONeal",
+      "G. Avallone",
+      "N. Avdeev",
+      "M. S. Averill",
+      "E. A. Avila",
+      "S. Babak",
+      "S. Bae",
+      "S. Bagnasco",
+      "S. Baimukhametova",
+      "L. Baiotti",
+      "T. Baka",
+      "K. A. Baker",
+      "T. Baker",
+      "G. Balbi",
+      "G. Baldi",
+      "N. Baldicchi",
+      "M. Ball",
+      "G. Ballardin",
+      "M. Ballelli"
+    ],
+    "link": "https://arxiv.org/abs/2612.29073",
+    "score": 0.4850911796092987
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27343",
+    "title": "Constraining High-Scale $U(1)$ Phase Transitions with LIGO--Virgo--KAGRA O1--O4a data",
+    "authors": [
+      "Wan-Zhe Feng",
+      "Huai-Ke Guo",
+      "Sheng-Jie Liu",
+      "Ru-Han Rao"
+    ],
+    "link": "https://arxiv.org/abs/2612.27343",
+    "score": 0.48479512333869934
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27360",
+    "title": "Superradiant Reverberation Mapping",
+    "authors": [
+      "Cyril Creque-Sarbinowski",
+      "David Cyncynates",
+      "Amelia Drew"
+    ],
+    "link": "https://arxiv.org/abs/2612.27360",
+    "score": 0.4829067885875702
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27457",
+    "title": "Spectra and Polarimetry of Accretion Disks with Geometrically Thick Envelopes: Postprocessing Near-Eddington AthenaK Accretion Simulations",
+    "authors": [
+      "Chris Nagele",
+      "Julian H. Krolik",
+      "Lizhong Zhang",
+      "Brooks E. Kinch",
+      "Jeremy D. Schnittman"
+    ],
+    "link": "https://arxiv.org/abs/2612.27457",
+    "score": 0.4813400208950043
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.29438",
+    "title": "Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597",
+    "authors": [
+      "Osase Omoruyi",
+      "Grant R. Tremblay",
+      "Michael Reefe",
+      "Francoise Combes",
+      "Megan Donahue",
+      "Jade A. Gray",
+      "Stefi A. Baum",
+      "Elizabeth L. Blanton",
+      "Esra Bulbul",
+      "Tracy E. Clarke",
+      "Thomas Connor",
+      "Timothy A. Davis",
+      "Alastair C. Edge",
+      "Louise O. V. Edwards",
+      "Andrew C. Fabian",
+      "Christine Forman",
+      "William R. Forman",
+      "Massimo Gaspari",
+      "Salmoli Ghosh",
+      "Pierre Guillard",
+      "Julie Hlavacek-Larrondo",
+      "Ralph P. Kraft",
+      "Yuan Li",
+      "Michael A. McDonald",
+      "Brian R. McNamara",
+      "Christopher P O'Dea",
+      "Patrick Ogle",
+      "J. B. Raymond Oonk",
+      "Fabio Pacucci",
+      "Scott W. Randall",
+      "H. R. Russell",
+      "Philippe Salomé",
+      "Aurora Simionescu",
+      "Yuanyuan Su",
+      "Ming Sun",
+      "Prathamesh Tamhane",
+      "Belinda Wilkes",
+      "Keduse Worku"
+    ],
+    "link": "https://arxiv.org/abs/2612.29438",
+    "score": 0.4777888357639313
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.29369",
+    "title": "New highly plausible black holes with luminous companions in Gaia DR4",
+    "authors": [
+      "Tatiana Mouzykantskii",
+      "Zofia Kaczmarek",
+      "Vasily Belokurov"
+    ],
+    "link": "https://arxiv.org/abs/2612.29369",
+    "score": 0.4775739312171936
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.27427",
+    "title": "Swallowed whole or torn apart? Tidal disruption of charged bodies by charged black holes",
+    "authors": [
+      "Victor F. C. Vieira",
+      "Caio F. B. Macedo",
+      "Leandro A. Oliveira",
+      "Jeferson de Oliveira"
+    ],
+    "link": "https://arxiv.org/abs/2612.27427",
+    "score": 0.4752781093120575
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.28899",
+    "title": "Probing modified gravity through the trapping of light",
+    "authors": [
+      "Francisco S. N. Lobo"
+    ],
+    "link": "https://arxiv.org/abs/2612.28899",
+    "score": 0.47445395588874817
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.28488",
+    "title": "Resonant mode excitations in subsolar-mass neutron star binaries",
+    "authors": [
+      "Zhiqiang Miao",
+      "Dong Lai"
+    ],
+    "link": "https://arxiv.org/abs/2612.28488",
+    "score": 0.47315317392349243
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.27934",
+    "title": "Probing effective quantum gravity with quasiperiodic oscillations",
+    "authors": [
+      "Sardor Murodov"
+    ],
+    "link": "https://arxiv.org/abs/2612.27934",
+    "score": 0.47291380167007446
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.28618",
+    "title": "GA-NIFS: Unveiling Feedback, Environment and Black Hole Growth of Two Quasars at $z \\sim 6.5$ with the sRMS Technique",
+    "authors": [
+      "C. Prieto-Jiménez",
+      "M. Perna",
+      "S. Arribas",
+      "I. Lamperti",
+      "M. Marshall",
+      "B. Rodríguez del Pino",
+      "A. J. Bunker",
+      "R. Maiolino",
+      "H. Übler",
+      "E. Bertola",
+      "G. Cresci",
+      "E. Parlanti",
+      "B. Trefoloni",
+      "L. Ulivi",
+      "G. Venturi",
+      "S. Zamora",
+      "J. Álvarez-Márquez",
+      "P. Álvarez-Martín",
+      "E. Piconcelli",
+      "L. Zappacosta"
+    ],
+    "link": "https://arxiv.org/abs/2612.28618",
+    "score": 0.4708690047264099
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.28151",
+    "title": "Understanding spectral behaviors of blazars at optical window in a unified manner",
+    "authors": [
+      "Yunguo Jiang",
+      "Chenli Ma",
+      "Xu Chen"
+    ],
+    "link": "https://arxiv.org/abs/2612.28151",
+    "score": 0.4689674973487854
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.28593",
+    "title": "Squeezed Gravitons as a probe of Quantum Gravity",
+    "authors": [
+      "Panagiotis Dorlis",
+      "Nick E. Mavromatos",
+      "Sarben Sarkar"
+    ],
+    "link": "https://arxiv.org/abs/2612.28593",
+    "score": 0.4688929319381714
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27432",
+    "title": "SDSS-V LVM: Mapping chemical abundances, ionization, and kinematics of the Wolf-Rayet bubbles S 308 and NGC 3199",
+    "authors": [
+      "Oleg V. Egorov",
+      "Kathryn Kreckel",
+      "Guillermo A. Blanc",
+      "Niv Drory",
+      "Evgeniya S. Egorova",
+      "José G. Fernández-Trincado",
+      "Pablo García",
+      "Evelyn J. Johnston",
+      "Slawa Kabanovic",
+      "Dhanesh Krishnarao",
+      "Fu-Heng Liang",
+      "Knox S. Long",
+      "Alfredo Mejía-Narváez",
+      "José Eduardo Méndez Delgado",
+      "Christophe Morisset",
+      "Sebastian F. Sanchez",
+      "Andreas A. C. Sander",
+      "Amrita Singh",
+      "Jesús A. Toalá",
+      "Dmitry Bizyaev",
+      "Ivan Yu. Katkov"
+    ],
+    "link": "https://arxiv.org/abs/2612.27432",
+    "score": 0.4682997465133667
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.27315",
+    "title": "QPOs and Observational constraints on Quantum corrected Schwarzschild black hole within EFT framework",
+    "authors": [
+      "Vishnu Rajagopal",
+      "Suman Kumar Panja"
+    ],
+    "link": "https://arxiv.org/abs/2612.27315",
+    "score": 0.46608617901802063
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.28281",
+    "title": "Enhanced chiral gravitational waves from non-canonical axion inflation with homogeneous backreaction",
+    "authors": [
+      "Jun'ya Kume"
+    ],
+    "link": "https://arxiv.org/abs/2612.28281",
+    "score": 0.4649929404258728
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.29174",
+    "title": "The Role of the Bulge Potential in SMBH Growth during Galaxy Mergers",
+    "authors": [
+      "Naomichi Yutani",
+      "Takayuki R. Saitoh"
+    ],
+    "link": "https://arxiv.org/abs/2612.29174",
+    "score": 0.462748646736145
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27368",
+    "title": "Just a Phase? Dark Energy Transitions in Light of DESI",
+    "authors": [
+      "Seth Koren",
+      "Sai Chaitanya Tadepalli",
+      "Yuhsin Tsai"
+    ],
+    "link": "https://arxiv.org/abs/2612.27368",
+    "score": 0.461377888917923
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27337",
+    "title": "Dark matter self-interactions from quantum forces",
+    "authors": [
+      "Steven Ferrante",
+      "Maxim Perelstein",
+      "Chinhsan Sieng",
+      "Bingrong Yu"
+    ],
+    "link": "https://arxiv.org/abs/2612.27337",
+    "score": 0.4611303210258484
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.29432",
+    "title": "Beyond Little Red Dots: a RUBIES Census of Broad-line AGN at $3<z<9$",
+    "authors": [
+      "Helena Treiber",
+      "Jenny E. Greene",
+      "David J. Setton",
+      "Raphael E. Hviding",
+      "Anna de Graaff",
+      "Gabriel Brammer",
+      "Tim B. Miller",
+      "Rachel Bezanson",
+      "Nikko J. Cleri",
+      "Andy D. Goulding",
+      "Michaela Hirschmann",
+      "Ivo Labbe",
+      "Joel Leja",
+      "Yilun Ma",
+      "Jorryt Matthee",
+      "Ian McConachie",
+      "Rohan P. Naidu",
+      "Pascal A. Oesch",
+      "Rana Osman",
+      "Yunchong Zhang"
+    ],
+    "link": "https://arxiv.org/abs/2612.29432",
+    "score": 0.46008434891700745
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.28198",
+    "title": "A proton-synchrotron interpretation of the TeV excess in PG 1553+113",
+    "authors": [
+      "Ji-Gui Cheng",
+      "Le Zou"
+    ],
+    "link": "https://arxiv.org/abs/2612.28198",
+    "score": 0.4583951234817505
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.29247",
+    "title": "Polarized indirect images of equatorial emission around regular compact objects",
+    "authors": [
+      "Tsanimir Angelov",
+      "Rasim Bekir",
+      "Galin Gyulchev",
+      "Petya Nedkova",
+      "Stoytcho Yazadjiev"
+    ],
+    "link": "https://arxiv.org/abs/2612.29247",
+    "score": 0.457630455493927
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.28356",
+    "title": "Warped Accretion Disks around Black Holes. I. Continuum Reverberation Mapping",
+    "authors": [
+      "Bo-An Chen",
+      "Bei You",
+      "Hai-Cheng Feng",
+      "Sha-Sha Li"
+    ],
+    "link": "https://arxiv.org/abs/2612.28356",
+    "score": 0.455053448677063
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.28780",
+    "title": "What's the speed limit for classical gravitational wave inference?",
+    "authors": [
+      "James Alvey",
+      "Lawrence Berry",
+      "Chiara Cecchini",
+      "Robin Chan",
+      "Iman Faisal",
+      "Will Handley",
+      "Toby Lovick",
+      "Harsh Narola",
+      "Thomas C. K. Ng",
+      "Mauro Pieroni",
+      "Metha Prathaban",
+      "Nikhil Sarin",
+      "Farah Wallauer",
+      "Isaac C. F. Wong",
+      "Thibeau Wouters",
+      "David Yallup"
+    ],
+    "link": "https://arxiv.org/abs/2612.28780",
+    "score": 0.4548984467983246
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.29289",
+    "title": "Seeding the First Galaxies through Primordial Black Hole Clustering",
+    "authors": [
+      "Wei-Xiang Feng",
+      "Florian Kühnel"
+    ],
+    "link": "https://arxiv.org/abs/2612.29289",
+    "score": 0.45233386754989624
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.28968",
+    "title": "Kerr waveforms and energy flux at strong coupling",
+    "authors": [
+      "A. Cipriani",
+      "F. Fucito",
+      "J. F. Morales",
+      "A. Nagar",
+      "H. Poghosyan",
+      "R. Poghossian"
+    ],
+    "link": "https://arxiv.org/abs/2612.28968",
+    "score": 0.45205995440483093
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.27400",
+    "title": "Nuggets of Positivity: Panning the Six-Point Amplitude in a Single Goldstone EFT",
+    "authors": [
+      "Stefan Kremminger",
+      "Andrew J. Tolley"
+    ],
+    "link": "https://arxiv.org/abs/2612.27400",
+    "score": 0.4503049850463867
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.27510",
+    "title": "Black holes in dark matter halos: what a spinning particle sees",
+    "authors": [
+      "Sergio Bravo Medina",
+      "Nelson Velandia S.J"
+    ],
+    "link": "https://arxiv.org/abs/2612.27510",
+    "score": 0.4480110704898834
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.28183",
+    "title": "Effects of Different DESI DR2 BAO Tracers on the Equation-of-State of Dark Energy",
+    "authors": [
+      "Kai-Lin Qin",
+      "Hai-Nan Lin"
+    ],
+    "link": "https://arxiv.org/abs/2612.28183",
+    "score": 0.44486984610557556
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.28055",
+    "title": "Electromagnetic self-force on a charged particle in a circular orbit around a Reissner-Nordström black hole",
+    "authors": [
+      "Xuchen Lu",
+      "Qing Gao",
+      "Yungui Gong",
+      "Bokai Zhang",
+      "Chao Zhang",
+      "Wenting Zhou"
+    ],
+    "link": "https://arxiv.org/abs/2612.28055",
+    "score": 0.4447028636932373
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27554",
+    "title": "Wolf-Rayet progenitors: Shock-Powered Precursors of Type Ibn Supernovae",
+    "authors": [
+      "Yusuke Inoue",
+      "Keiichi Maeda"
+    ],
+    "link": "https://arxiv.org/abs/2612.27554",
+    "score": 0.4444153308868408
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.27391",
+    "title": "Axial perturbations of viscous stars: quasinormal modes, tidal response, and gravitational-wave scattering",
+    "authors": [
+      "Amanda Guerrieri",
+      "Gabriel S. Rocha",
+      "Gabriel S. Denicol",
+      "Raissa F. P. Mendes"
+    ],
+    "link": "https://arxiv.org/abs/2612.27391",
+    "score": 0.44382867217063904
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.27930",
+    "title": "Lyapunov stability of geodesics, shadow and quasinormal modes of a Schwarzschild black hole with a global monopole",
+    "authors": [
+      "Balendra Pratap Singh"
+    ],
+    "link": "https://arxiv.org/abs/2612.27930",
+    "score": 0.4417415261268616
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.28732",
+    "title": "Probing full-shape cosmological collider signals with dark-ages 21 cm fluctuations",
+    "authors": [
+      "Shuntaro Aoki",
+      "Tomo Takahashi"
+    ],
+    "link": "https://arxiv.org/abs/2612.28732",
+    "score": 0.4414876699447632
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.27753",
+    "title": "Discovery of a hot, 9-minute orbital period, ultra-compact accreting binary: BGEM J1853-1854",
+    "authors": [
+      "Alekzander Kosakowski",
+      "Ingrid Pelisoli",
+      "J. van Roestel",
+      "Felix Arnon Teutloff",
+      "Thomas Kupfer",
+      "William Weitian Yu",
+      "Gavin Ramsay",
+      "Paul J. Groot",
+      "Sumari Barocci-Faul",
+      "Steven D. Bloemen",
+      "V. S. Dhillon",
+      "Victor Moloi",
+      "Danielle L. A. Pieterse",
+      "Simone Scaringi",
+      "Hugo Tranin",
+      "Paul Vreeswijk"
+    ],
+    "link": "https://arxiv.org/abs/2612.27753",
+    "score": 0.4410502314567566
+  }
+]
