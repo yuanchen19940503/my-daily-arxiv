@@ -1,0 +1,608 @@
+[
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.37135",
+    "title": "Impact of Dark-Matter Subhalos on Relaxation and Extreme-Mass-Ratio Inspiral Formation",
+    "authors": [
+      "Chen Feng",
+      "Mu-Chun Chen"
+    ],
+    "link": "https://arxiv.org/abs/2612.37135",
+    "score": 0.5177643299102783
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.36438",
+    "title": "Which Mechanisms Power Electromagnetic Precursors to Compact Binary Mergers?",
+    "authors": [
+      "Tomoki Wada",
+      "Bing Zhang"
+    ],
+    "link": "https://arxiv.org/abs/2612.36438",
+    "score": 0.5079191327095032
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.36375",
+    "title": "Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background",
+    "authors": [
+      "Harsh Mehta",
+      "Mohit Raj Sah",
+      "Suvodip Mukherjee"
+    ],
+    "link": "https://arxiv.org/abs/2612.36375",
+    "score": 0.5006923079490662
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.37416",
+    "title": "Distributed sequential simulation-based inference for massive black hole binaries",
+    "authors": [
+      "Huifang Lyu",
+      "James Alvey",
+      "Philippa S. Cole",
+      "Valerie Domcke",
+      "Paraskevas Lampropoulos",
+      "Mauro Pieroni",
+      "Christoph Weniger"
+    ],
+    "link": "https://arxiv.org/abs/2612.37416",
+    "score": 0.5003176331520081
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.36622",
+    "title": "Signalling across a black-hole horizon with entangled pilot waves beyond the Born rule",
+    "authors": [
+      "M. D. Towler"
+    ],
+    "link": "https://arxiv.org/abs/2612.36622",
+    "score": 0.4978402256965637
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.36940",
+    "title": "How isotropic is the nanohertz sky? Anisotropies and their detectability with pulsar timing arrays",
+    "authors": [
+      "Giulia Cusin",
+      "Cyril Pitrou"
+    ],
+    "link": "https://arxiv.org/abs/2612.36940",
+    "score": 0.4966316223144531
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.37279",
+    "title": "Periodic orbits and gravitational waveforms around rapidly rotating Ellis--Bronnikov wormholes: throat signatures beyond the Kerr bound",
+    "authors": [
+      "Takol Tangphati",
+      "Phongpichit Channuie",
+      "Ayan Banerjee",
+      "Rashed Abu Hammour"
+    ],
+    "link": "https://arxiv.org/abs/2612.37279",
+    "score": 0.49569591879844666
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.36317",
+    "title": "Extreme Cusp Lensing Anomalies as Probes of Dense Dark Matter Subhalos",
+    "authors": [
+      "Shucheng Xiang",
+      "Daneng Yang",
+      "Siyuan Hou",
+      "Lei Lei",
+      "Guoliang Li",
+      "Yi-Zhong Fan"
+    ],
+    "link": "https://arxiv.org/abs/2612.36317",
+    "score": 0.4892094135284424
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.36751",
+    "title": "Pulsars in Globular Clusters",
+    "authors": [
+      "Grzegorz Wiktorowicz",
+      "Debatri Chattopadhyay",
+      "Mirek Giersz",
+      "Abbas Askar",
+      "Lucas Hellström",
+      "Renuka Pechetti",
+      "Arthur Silva Magalhães"
+    ],
+    "link": "https://arxiv.org/abs/2612.36751",
+    "score": 0.4848138689994812
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.37430",
+    "title": "Energy Extraction and Hotspot Imaging Driven by Magnetic Reconnection in Rotating Hairy Horndeski Black Holes",
+    "authors": [
+      "Shi-Hao Wang",
+      "Ke-Jian He",
+      "Guo-Ping Li",
+      "Yuan Meng"
+    ],
+    "link": "https://arxiv.org/abs/2612.37430",
+    "score": 0.4830195903778076
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.35602",
+    "title": "Identifying extremely high-redshift black holes with LISA",
+    "authors": [
+      "Sophia Yi",
+      "Valerio De Luca",
+      "Loris Del Grosso",
+      "Gabriele Franciolini",
+      "Konstantinos Kritos",
+      "Emanuele Berti"
+    ],
+    "link": "https://arxiv.org/abs/2612.35602",
+    "score": 0.4811437129974365
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.37626",
+    "title": "Detectable gravity modes in coalescing subsolar neutron stars",
+    "authors": [
+      "Fabian Gittins",
+      "Valerio De Luca",
+      "Loris Del Grosso",
+      "Emanuele Berti"
+    ],
+    "link": "https://arxiv.org/abs/2612.37626",
+    "score": 0.48101553320884705
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.35667",
+    "title": "Fast intermediate-mass black hole growth via repeated mergers of Population III and II stellar black holes",
+    "authors": [
+      "Manuel Arca Sedda",
+      "Alessandro Lupi"
+    ],
+    "link": "https://arxiv.org/abs/2612.35667",
+    "score": 0.4790600538253784
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.37128",
+    "title": "Probing Short-Wavelength Primordial Gravitational Waves through Scalar CMB Anisotropies",
+    "authors": [
+      "Anastasios Avgoustidis",
+      "Edmund J. Copeland",
+      "Adam Moss",
+      "Juhan Raidal"
+    ],
+    "link": "https://arxiv.org/abs/2612.37128",
+    "score": 0.4758678078651428
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37528",
+    "title": "Black hole seeds from self-interacting dark matter I: Gravothermal evolution, the role of baryons and velocity-dependent cross sections",
+    "authors": [
+      "Roberto Caiozzo",
+      "Dominic Agius",
+      "Daniele Gaggero",
+      "Gianfranco Bertone"
+    ],
+    "link": "https://arxiv.org/abs/2612.37528",
+    "score": 0.4750436544418335
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.36810",
+    "title": "Second-order correlations of relic gravitons via parametric interferometry",
+    "authors": [
+      "Massimo Giovannini"
+    ],
+    "link": "https://arxiv.org/abs/2612.36810",
+    "score": 0.47424930334091187
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.37658",
+    "title": "How fast does an orbiting companion erode a dark matter spike? Depletion timescales and dynamical friction from $N$-body simulations",
+    "authors": [
+      "Francesca Scarcella",
+      "Bradley J. Kavanagh"
+    ],
+    "link": "https://arxiv.org/abs/2612.37658",
+    "score": 0.4737178385257721
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.35644",
+    "title": "Low recoil energy direct detection of dark disk and solar system trapped dark matter",
+    "authors": [
+      "Raghuveer Garani",
+      "Thomas Hambye",
+      "Jorge Peñarrubia"
+    ],
+    "link": "https://arxiv.org/abs/2612.35644",
+    "score": 0.471357136964798
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.37551",
+    "title": "Eikonal Resonances of Black Hole Binaries",
+    "authors": [
+      "Matteo Nanni",
+      "Marta Orselli",
+      "Ariadna Ribes Metidieri"
+    ],
+    "link": "https://arxiv.org/abs/2612.37551",
+    "score": 0.46981924772262573
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.36367",
+    "title": "MUCUR GRMHD: Testing the Meridional-Plane Code, and Relativistic Jets from Equatorially Fed Kerr Black Holes",
+    "authors": [
+      "Orhan Donmez",
+      "Ghulam Mustafa",
+      "Chengxun Yuan"
+    ],
+    "link": "https://arxiv.org/abs/2612.36367",
+    "score": 0.4660099446773529
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.36365",
+    "title": "Numerical Initial Data for all Quasicircular spinless Binary Black Holes with Physics-Informed Proper Orthogonal Decomposition Deep Operator Networks",
+    "authors": [
+      "Yu-Chen Zhou",
+      "Hao Ma",
+      "Zhoujian Cao",
+      "Tailin Wu",
+      "Felix M. Heinze"
+    ],
+    "link": "https://arxiv.org/abs/2612.36365",
+    "score": 0.4659672677516937
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.35891",
+    "title": "Galactic constraints on dark matter forces",
+    "authors": [
+      "P. B. Barbosa",
+      "E. Boero",
+      "S. Landau",
+      "A. Mart\\'ınez-Pedreño",
+      "C. J. A. P. Martins",
+      "M. T. Murphy"
+    ],
+    "link": "https://arxiv.org/abs/2612.35891",
+    "score": 0.4653414189815521
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.35744",
+    "title": "Cosmological Implications of the Interacting Metastability in Emergent Dark Energy",
+    "authors": [
+      "Himanshu Chaudhary",
+      "Salvatore Capozziello",
+      "Dhruba Jyoti Gogoi",
+      "G. Mustafa",
+      "Chengxun Yuan"
+    ],
+    "link": "https://arxiv.org/abs/2612.35744",
+    "score": 0.46482497453689575
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37211",
+    "title": "A game theory based algorithm for identifying gravitationally bound substructures",
+    "authors": [
+      "Jayesh Saraswat",
+      "Surajit Paul",
+      "Prateek Gupta"
+    ],
+    "link": "https://arxiv.org/abs/2612.37211",
+    "score": 0.46190333366394043
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.37309",
+    "title": "Self-gravity in superradiant clouds of ultralight vectors: From ground-state protection to catalytic depletion",
+    "authors": [
+      "Zhen-Hong Lyu",
+      "Rong-Gen Cai",
+      "Shao-Jiang Wang"
+    ],
+    "link": "https://arxiv.org/abs/2612.37309",
+    "score": 0.46069180965423584
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.35958",
+    "title": "Optical Degeneracy and Tidal Effects of Black Holes Supported by a Nonminimally Coupled String Cloud",
+    "authors": [
+      "G. Alencar",
+      "R. N. Costa Filho",
+      "Francisco S. N. Lobo",
+      "Micael S. Oliveira",
+      "Marcos V. de S. Silva"
+    ],
+    "link": "https://arxiv.org/abs/2612.35958",
+    "score": 0.4563857913017273
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.36234",
+    "title": "Measuring dense nuclear matter parameters with supernova gravitational waves",
+    "authors": [
+      "Y. S. Abylkairov",
+      "A. Akhmetali",
+      "P. Cerdá-Durán",
+      "J. A. Font",
+      "A. Torres-Forné",
+      "A. S. Schneider",
+      "E. O'Connor",
+      "M. Zanolin",
+      "E. Abdikamalov"
+    ],
+    "link": "https://arxiv.org/abs/2612.36234",
+    "score": 0.45615023374557495
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37682",
+    "title": "Long-period Galactic Wolf-Rayet binaries are truly missing: Constraints from Gaia DR4 astrometry and binary population synthesis",
+    "authors": [
+      "K. Deshmukh",
+      "H. Sana",
+      "T. Shenar",
+      "M. M. Briel",
+      "D. Pauli",
+      "S. Janssens",
+      "K. Dsilva",
+      "P. Huijse",
+      "L. Mahy",
+      "J. Vrancken"
+    ],
+    "link": "https://arxiv.org/abs/2612.37682",
+    "score": 0.45397043228149414
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.37609",
+    "title": "Separation of Gravitational Perturbations of Myers--Perry--(A)dS Black Holes in Arbitrary Dimensions via a Single Scalar Potential",
+    "authors": [
+      "Hong-Da Lyu",
+      "Jun-Kun Zhao"
+    ],
+    "link": "https://arxiv.org/abs/2612.37609",
+    "score": 0.4527626931667328
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.35718",
+    "title": "Microlocal Defect Measures, Momentum Averaging, and Global Weak Solutions for the Einstein-Vlasov System in Bianchi Class B Cosmologies",
+    "authors": [
+      "Jean Baptiste Patenou"
+    ],
+    "link": "https://arxiv.org/abs/2612.35718",
+    "score": 0.4517478942871094
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.35633",
+    "title": "A multipolar expansion of halo-by-halo bias to probe large-scale anisotropies",
+    "authors": [
+      "Constanza A. Soto-Suárez",
+      "Antonio D. Montero-Dorta",
+      "Aseem Paranjape",
+      "Ravi K. Sheth",
+      "Ignacio G. Alfaro",
+      "Andrés Balaguera-Antolínez"
+    ],
+    "link": "https://arxiv.org/abs/2612.35633",
+    "score": 0.4493436813354492
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37732",
+    "title": "On the naturalness of gravitational waves from strong first-order phase transitions",
+    "authors": [
+      "Fabio Bernardo",
+      "Andrea Ianniccari",
+      "Antonio Junior Iovino",
+      "Philipp Schicho"
+    ],
+    "link": "https://arxiv.org/abs/2612.37732",
+    "score": 0.4484993517398834
+  },
+  {
+    "source": "astro-ph, gr-qc",
+    "arxiv_id": "2612.35641",
+    "title": "METRICS: An open-source framework for metric perturbations with spectral methods in the Regge-Wheeler and harmonic gauges",
+    "authors": [
+      "Adrian Ka-Wai Chung"
+    ],
+    "link": "https://arxiv.org/abs/2612.35641",
+    "score": 0.44776496291160583
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.35761",
+    "title": "On the identification of candidate intermediate-mass star-forming regions in the outer Galaxy",
+    "authors": [
+      "Nicholas Larose",
+      "C. R. Kerton",
+      "Kathryn Devine",
+      "Grace Wolf-Chase"
+    ],
+    "link": "https://arxiv.org/abs/2612.35761",
+    "score": 0.4466867744922638
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37467",
+    "title": "Fast Machine Learning for Science: A Roadmap",
+    "authors": [
+      "Javier Duarte",
+      "Ryan Kastner",
+      "Thea Aarrestad",
+      "Gert Cauwenberghs",
+      "Yuan-Tang Chou",
+      "Philip Harris",
+      "Tae Min Hong",
+      "Maira Khan",
+      "Zepeng Li",
+      "Mia Liu",
+      "Yue Ma",
+      "Benedikt Maier",
+      "Joey McClenaghan",
+      "David W. Miller",
+      "Corrinne Mills",
+      "Jennifer Ngadiuba",
+      "Joseph D. Osborn",
+      "Rayan Saab",
+      "Jan-Frederik Schulte",
+      "Nhan Tran",
+      "Daniel Abadjiev",
+      "G Abarajithan",
+      "Sagar Addepalli",
+      "Divij Agarwal",
+      "Samer Ali",
+      "Kevin H. Alvarez",
+      "Chiara Amendola",
+      "Benedict Armstrong",
+      "Aman Arora",
+      "Akbota Assan",
+      "Curt Bansil",
+      "Daniel Baxter",
+      "Doug Berry",
+      "Prajita Bhattarai",
+      "Giulio Bianchini",
+      "Oleksandr Borysov",
+      "Daniel Bowring",
+      "Davide Braga",
+      "Grace Bratrud",
+      "Samuel Kai Bright-Thonney",
+      "Christopher Edward Brown",
+      "Luca Buonanno",
+      "David Burnette",
+      "Ivan Amos Cali",
+      "Ana Sofía Calle Muñoz",
+      "Ben Carlson",
+      "Richard Cavanaugh",
+      "Buğra Ceylan",
+      "Fabien Chaix",
+      "Chia-En Chang",
+      "Deep Chatterjee",
+      "Frederic T. Chong",
+      "Seokju Chung",
+      "Diego Ciangottini",
+      "Noah Clarke Hall",
+      "Miles Cochran-Branson",
+      "Max Michael Cohen",
+      "Isaiah Conway",
+      "Arianna Cox",
+      "Matteo Cremonesi",
+      "Dimitrios Danopoulos",
+      "Arghya Ranjan Das",
+      "Abhilasha Dave",
+      "André David",
+      "Suleyman Demirsoy",
+      "Dmitri Peter Demler",
+      "Paul Devouge",
+      "Giuseppe Di Guglielmo",
+      "Karri Folan Di Petrillo",
+      "Daniel Diaz",
+      "Jennet Dickinson",
+      "Sebastian Dittmeier",
+      "Rotem Dover",
+      "Raymond Duenas",
+      "Yuvaraj Elangovan",
+      "Farah Fahim",
+      "Yongbin Feng",
+      "Georgios Flengas",
+      "Abhijith Gandrakota",
+      "Dolores Garcia",
+      "Daniel Gaytan-Villarreal",
+      "Donatella Genovese",
+      "Lino Oscar Gerlach",
+      "Manuel Giffels",
+      "Sabrina Giorgetti",
+      "Maciej Mikolaj Glowacki",
+      "Julia Gonski",
+      "Shitij Govil",
+      "Lindsey Gray",
+      "Eilam Gross",
+      "Andi Gu",
+      "Madhusudan Gujral",
+      "Aarush Gupta",
+      "Bhavya Gupta",
+      "Harshul Gupta",
+      "Rajat Gupta",
+      "Ramya Gurunathan",
+      "Cong Hao",
+      "Ciaran Hasnip",
+      "Benjamin Hawks"
+    ],
+    "link": "https://arxiv.org/abs/2612.37467",
+    "score": 0.44622570276260376
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.36876",
+    "title": "Particle dynamics, scattering and thermal effects around a noncommutative black hole with Lorentzian smearing",
+    "authors": [
+      "B. Santos",
+      "A. A. Araújo Filho",
+      "A. F. Santos"
+    ],
+    "link": "https://arxiv.org/abs/2612.36876",
+    "score": 0.446174681186676
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37349",
+    "title": "Double Thermal Inflation with a PeV-Scale Flaton: Moduli Dilution and Gravitational Wave Signatures",
+    "authors": [
+      "Hyukjung Kim",
+      "Heeseung Zoe"
+    ],
+    "link": "https://arxiv.org/abs/2612.37349",
+    "score": 0.44611719250679016
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.36793",
+    "title": "Identifying Pulsar Candidates from PLUIDs: Cross-matching 4FGL-DR4 with eRASS1 X-ray Sources",
+    "authors": [
+      "Vishal Yalavarti",
+      "Shantanu Desai"
+    ],
+    "link": "https://arxiv.org/abs/2612.36793",
+    "score": 0.44601964950561523
+  },
+  {
+    "source": "astro-ph",
+    "arxiv_id": "2612.37263",
+    "title": "Primordial Black Holes from Hyperinflation to Slow-Roll Inflation and Back",
+    "authors": [
+      "Amjad Ashoorioon",
+      "Navid Talebizadeh"
+    ],
+    "link": "https://arxiv.org/abs/2612.37263",
+    "score": 0.44477900862693787
+  },
+  {
+    "source": "gr-qc",
+    "arxiv_id": "2612.36954",
+    "title": "Revisiting the greybody factor of near-extremal black holes: Heun analysis and Schwarzian corrections",
+    "authors": [
+      "Giulio Bonelli",
+      "Gorka Prieto-Varela",
+      "Alessandro Tanzini"
+    ],
+    "link": "https://arxiv.org/abs/2612.36954",
+    "score": 0.4422062337398529
+  }
+]
